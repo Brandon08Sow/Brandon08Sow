@@ -53,7 +53,9 @@ Uncomment after successfully running snake.yml.
 
 <!-- PIXEL COMPANION -->
 
-<img width="512" height="512" alt="像素蘑菇人行走動畫" src="https://github.com/user-attachments/assets/1c70a2d5-315a-48ee-b58c-e4895683868a" />
+<img width="100" alt="像素蘑菇人行走動畫" src="https://github.com/user-attachments/assets/1c70a2d5-315a-48ee-b58c-e4895683868a" />
+
+<br>
 <sub>Good things take time to grow.</sub>
 
 </div>
