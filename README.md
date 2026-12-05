@@ -2,7 +2,8 @@
 <div align="center">
 
 <!-- FOREST BANNER -->
-<!-- Replace this banner after uploading your forest artwork -->
+<img width="2172" height="724" alt="月光下的森林像素工作室" src="https://github.com/user-attachments/assets/08c6e511-2b65-444b-9588-e173fac4bf75" />
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0E1D24,50:193C36,100:326451&text=Brandon%20Sow&fontSize=42&fontColor=F5E8CB&desc=A%20little%20world%20of%20code%20and%20imagination&descSize=15&descAlignY=75" alt="Forest Banner"/>
 
