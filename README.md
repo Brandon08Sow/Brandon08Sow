@@ -56,3 +56,6 @@ Uncomment after successfully running snake.yml.
 <sub>Good things take time to grow.</sub>
 
 </div>
+
+<img width="512" height="512" alt="可愛蘑菇角色行走動畫" src="https://github.com/user-attachments/assets/f8587420-40a1-4b41-ac0c-e7f868199b07" />
+
