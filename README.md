@@ -1,25 +1,23 @@
 
 <div align="center">
 
-<!-- FOREST BANNER -->
-<img width="2172" height="724" alt="月光下的森林像素工作室" src="https://github.com/user-attachments/assets/08c6e511-2b65-444b-9588-e173fac4bf75" />
+<!-- PIXEL FOREST -->
 
+<img width="100%" alt="Brandon's Pixel Forest" src="https://github.com/user-attachments/assets/08c6e511-2b65-444b-9588-e173fac4bf75"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0E1D24,50:193C36,100:326451&text=Brandon%20Sow&fontSize=42&fontColor=F5E8CB&desc=A%20little%20world%20of%20code%20and%20imagination&descSize=15&descAlignY=75" alt="Forest Banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=27&duration=3500&pause=1000&color=84A98C&center=true&vCenter=true&width=550&height=45&lines=Welcome%2C+traveler!;Exploring+data+and+creative+coding;Building+interfaces+with+personality;Creating+my+own+little+world" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=3500&pause=1500&color=C99548&center=true&vCenter=true&width=600&height=40&lines=Welcome%2C+traveler!;A+little+world+of+code+and+imagination;Still+learning.+Still+creating." alt="Typing Animation"/>
 
 <sub>Information Management Student · Malaysia</sub>
 
 </div>
 
-## 🍄 Hello, traveler
+## Hello, traveler!
 
-I'm Brandon, an Information Management student currently gaining experience in data science and web development.
+I'm Brandon, currently exploring data science, web development and creative coding.
 
-I enjoy creative interfaces, pixel art, gaming and turning complex data into meaningful visual experiences.
+I enjoy building interactive interfaces, playing games and bringing imaginative ideas to life.
 
-## Inventory
+## My Inventory
 
 <div align="center">
 
@@ -31,21 +29,15 @@ I enjoy creative interfaces, pixel art, gaming and turning complex data into mea
 
 ## Currently Exploring
 
-| | |
+| Interest | Focus |
 | :--- | :--- |
-| 🌿 Data Visualization | 🎨 Creative Web Design |
-| ✦ UI/UX & Motion Design | 🍄 Indie Game Development |
+| Data Visualization | Interactive dashboards & graphs |
+| Creative Development | Web design, UI/UX & motion |
+| Game Development | Mushroom After Midnight |
 
-## Little Projects
+<sub>Learning through personal experiments and real-world projects.</sub>
 
-- **Interactive Dashboards** · Data visualization and frontend development.
-- **Interactive Graphs** · Exploring connected data and visual relationships.
-- **Mushroom After Midnight** · A personal indie game concept.
-
-<sub>Industrial projects are described without proprietary code or company data.</sub>
-
-<!--
-CONTRIBUTION SNAKE
+<!-- CONTRIBUTION SNAKE
 Uncomment after successfully running snake.yml.
 
 <div align="center">
@@ -54,12 +46,13 @@ Uncomment after successfully running snake.yml.
   <img width="100%" src="https://raw.githubusercontent.com/Brandon08Sow/Brandon08Sow/output/snake-light.svg" alt="Contribution Snake"/>
 </picture>
 </div>
+
 -->
 
 <div align="center">
 
-✦ ━━━━━━━━━ 🍄 ━━━━━━━━━ ✦
+<!-- PIXEL COMPANION -->
 
-<sub>Still learning. Still creating.</sub>
+<sub>Good things take time to grow.</sub>
 
 </div>
